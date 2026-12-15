@@ -1,0 +1,14 @@
+interface:
+  display_name: Anime Concept Art
+  short_description: Аниме-концепты, ракурсы, позы и выражения лица
+  default_prompt: 'Используй $anime-concept-art: создай концепт по приложенным референсам
+    и описанию, соблюдая указанный состав листа.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

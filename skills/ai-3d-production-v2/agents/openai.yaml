@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 3D Production v2"
+  short_description: "Пространственная конструкция, построение и наблюдение в Blender"
+  default_prompt: "Примени $ai-3d-production-v2 к моей задаче с учётом назначения результата и доступных референсов."
